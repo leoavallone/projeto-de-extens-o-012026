@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 760" role="img" aria-labelledby="titulo descricao">
+  <title id="titulo">Espaço Louvor e Vida</title>
+  <desc id="descricao">Logo da Igreja Espaço Louvor e Vida com símbolo colorido e texto azul claro</desc>
+  <rect width="900" height="760" fill="#ffffff"/>
+
+  <g transform="translate(285 70)">
+    <path d="M0 108 C24 55 82 21 152 21 L152 108 Z" fill="#f4d422"/>
+    <path d="M152 21 C183 21 195 39 195 75 C195 118 173 142 139 148 L139 108 C154 101 162 83 162 21 Z" fill="#99c33d"/>
+    <path d="M139 108 C154 101 162 83 162 21 L162 108 Z" fill="#7ea83a" opacity="0.65"/>
+
+    <path d="M260 20 L337 92 C358 52 399 47 421 73 C435 90 439 119 430 148 L260 148 Z" fill="#69bfdc"/>
+    <path d="M260 20 L260 148 L318 148 Z" fill="#9ac33d"/>
+    <path d="M302 89 L361 148 L260 148 Z" fill="#2e79ab" opacity="0.72"/>
+
+    <rect x="160" y="150" width="70" height="68" fill="#ffffff"/>
+    <rect x="247" y="150" width="70" height="68" fill="#ffffff"/>
+
+    <path d="M22 232 L177 232 C201 232 218 249 218 273 L218 440 C175 421 145 386 136 334 C121 400 86 442 38 442 C-4 442 -28 412 -24 358 C-19 294 7 251 22 232 Z" fill="#69bfdc"/>
+    <path d="M22 232 L110 232 L136 334 Z" fill="#f2a31e" opacity="0.9"/>
+    <path d="M110 232 L177 232 C201 232 218 249 218 273 L218 440 C175 421 145 386 136 334 Z" fill="#2e7fb7" opacity="0.9"/>
+    <path d="M136 334 C149 386 175 421 218 440 L218 360 C181 352 153 334 136 334 Z" fill="#91bc3b" opacity="0.8"/>
+
+    <path d="M267 232 L415 232 C452 232 479 261 481 313 C483 367 455 421 405 430 C361 438 317 425 277 389 L277 273 C277 249 292 232 317 232 Z" fill="#2e7fb7" opacity="0.9"/>
+    <path d="M386 328 C420 356 448 367 481 363 C474 407 442 427 405 430 C361 438 317 425 277 389 Z" fill="#f4d422"/>
+    <path d="M277 273 C311 307 328 363 326 450 C308 473 290 484 267 489 L267 232 L317 232 C292 232 277 249 277 273 Z" fill="#9ac33d" opacity="0.88"/>
+    <path d="M277 273 C311 307 328 363 326 450 C317 338 299 275 277 232 Z" fill="#7ea83a" opacity="0.45"/>
+  </g>
+
+  <text x="450" y="545" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="74" font-weight="300" letter-spacing="10" fill="#67bfdc">ESPAÇO</text>
+  <text x="270" y="642" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="88" font-weight="700" letter-spacing="4" fill="#67bfdc">LOUVOR</text>
+  <text x="514" y="662" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="175" font-weight="400" fill="#67bfdc">&amp;</text>
+  <text x="700" y="642" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="88" font-weight="700" letter-spacing="4" fill="#67bfdc">VIDA</text>
+</svg>

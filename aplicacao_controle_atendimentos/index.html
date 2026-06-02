@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Controle de Atendimentos</title>
+  <link rel="icon" type="image/jpeg" href="logo-elv.jpeg?v=4" />
+  <link rel="stylesheet" href="style.css?v=4" />
+</head>
+<body>
+  <header class="topo">
+    <div class="topo-conteudo">
+      <img class="logo-igreja" src="logo-elv.jpeg?v=4" alt="Espaço Louvor e Vida" />
+      <div>
+        <h1>Controle de Atendimentos</h1>
+        <p>Sistema simples para organização de solicitações e acompanhamento de atendimentos.</p>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="card formulario-card">
+      <h2>Novo atendimento</h2>
+      <form id="formAtendimento">
+        <div class="grid-form">
+          <div class="campo">
+            <label for="nome">Nome do solicitante</label>
+            <input type="text" id="nome" placeholder="Ex: Maria Oliveira" required />
+          </div>
+
+          <div class="campo">
+            <label for="telefone">Telefone</label>
+            <input type="text" id="telefone" placeholder="Ex: (11) 99999-9999" required />
+          </div>
+
+          <div class="campo">
+            <label for="servico">Tipo de solicitação</label>
+            <select id="servico" required>
+              <option value="">Selecione</option>
+              <option value="Cadastro/Atualização de dados">Cadastro/Atualização de dados</option>
+              <option value="Agendamento">Agendamento</option>
+              <option value="Dúvida ou orientação">Dúvida ou orientação</option>
+              <option value="Suporte/Atendimento">Suporte/Atendimento</option>
+              <option value="Outro">Outro</option>
+            </select>
+          </div>
+
+          <div class="campo">
+            <label for="status">Status</label>
+            <select id="status" required>
+              <option value="Pendente">Pendente</option>
+              <option value="Em andamento">Em andamento</option>
+              <option value="Concluído">Concluído</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="campo">
+          <label for="observacoes">Observações</label>
+          <textarea id="observacoes" rows="4" placeholder="Descreva brevemente a solicitação"></textarea>
+        </div>
+
+        <div class="acoes-form">
+          <button type="submit" class="btn principal">Salvar atendimento</button>
+          <button type="reset" class="btn secundario">Limpar formulário</button>
+        </div>
+      </form>
+    </section>
+
+    <section class="indicadores">
+      <div class="indicador">
+        <span id="totalAtendimentos">0</span>
+        <p>Total</p>
+      </div>
+      <div class="indicador">
+        <span id="totalPendentes">0</span>
+        <p>Pendentes</p>
+      </div>
+      <div class="indicador">
+        <span id="totalAndamento">0</span>
+        <p>Em andamento</p>
+      </div>
+      <div class="indicador">
+        <span id="totalConcluidos">0</span>
+        <p>Concluídos</p>
+      </div>
+    </section>
+
+    <section class="card lista-card">
+      <div class="cabecalho-lista">
+        <div>
+          <h2>Atendimentos cadastrados</h2>
+          <p>Os registros ficam salvos em um banco de dados local da aplicação.</p>
+        </div>
+        <div class="filtros">
+          <input type="text" id="busca" placeholder="Buscar por nome ou serviço" />
+          <select id="filtroStatus">
+            <option value="Todos">Todos</option>
+            <option value="Pendente">Pendente</option>
+            <option value="Em andamento">Em andamento</option>
+            <option value="Concluído">Concluído</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="tabela-wrapper">
+        <table>
+          <thead>
+            <tr>
+              <th>Data</th>
+              <th>Solicitante</th>
+              <th>Telefone</th>
+              <th>Serviço</th>
+              <th>Status</th>
+              <th>Ações</th>
+            </tr>
+          </thead>
+          <tbody id="listaAtendimentos"></tbody>
+        </table>
+      </div>
+
+      <p id="mensagemVazia" class="mensagem-vazia">Nenhum atendimento cadastrado ainda.</p>
+    </section>
+  </main>
+
+  <footer>
+    <p>Projeto de Extensão II - Engenharia de Software</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
